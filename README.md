@@ -1,17 +1,33 @@
-# DramaGrid for Windows
+# DramaGrid
 
-You need a 64-bit Windows 10 or 11 PC, about 2 GB of free space and a license key from the community.
+DramaGrid runs on your own PC and opens in your browser. You need a license key from the DramaGrid community on Skool.
 
-**Install or update:** open PowerShell from the Start menu, paste this line and press Enter.
+## Install (Windows 10 or 11, 64-bit, about 2 GB free)
+
+1. Open the Start menu, type **PowerShell** and open it. Not as administrator.
+2. Paste this line and press Enter:
 
 ```powershell
 irm https://raw.githubusercontent.com/masavik5-a11y/dramagrid-download/main/install.ps1 | iex
 ```
 
-It downloads the installer from this page, checks it, installs it and opens DramaGrid. You can read [the script](install.ps1) first. Only use this line from this page or from the community.
+3. A second window opens, then your browser. Keep that window open while you work.
+4. Paste your license key. Then add your own Claude and Kie keys under **Connections**.
 
-**Or by hand:** download the installer under [Releases](../../releases/latest). Windows warns you, because the app is new and not signed yet: **More info**, then **Run anyway**.
+Only use this line from here or from the DramaGrid community. Never paste lines from strangers into PowerShell.
 
-If Smart App Control is on, Windows may block the app. Please leave it on and wait for the signed version.
+## Every day
 
-DramaGrid includes FFmpeg (ffmpeg.org), licensed under the GNU GPL version 3. Its license and where to get its complete source code are in the FFmpeg folder of the installation. DramaGrid itself is not covered by the GPL and is not open source.
+- **Start:** the icon **DramaGrid (browser)** on your desktop. An old browser tab or a bookmark does not start it.
+- **Close:** type `close` in the DramaGrid window and press Enter. Please don't use the X.
+- **Backup:** type `backup` in that window. **Restore:** type `restore`.
+- **Update:** close DramaGrid and paste the install line again. Your series and keys stay.
+- **Keep the PC awake** while videos are being made.
+
+Everything you make stays on your PC, in `%LOCALAPPDATA%\DramaGridBrowser`. Don't delete that folder. Finished episodes are in `Videos\DramaGrid`.
+
+## Something does not work?
+
+Type `report` in the DramaGrid window. It saves a small file in your Documents, with no keys and nothing of your series. Send it in the community with a screenshot.
+
+DramaGrid includes FFmpeg (ffmpeg.org), licensed under the GNU GPL version 3. FFmpeg is a separate program that DramaGrid runs to export videos. Its licence and where to get its complete source code are in the FFmpeg folder of the installation. DramaGrid itself is not covered by the GPL.
